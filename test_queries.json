@@ -1,0 +1,12 @@
+[
+  {"query":"I no longer need my doctor's appointment","expected_id":"FAQ04"},
+  {"query":"When can I visit someone admitted in the hospital?","expected_id":"FAQ09"},
+  {"query":"What identification papers are required for a new patient?","expected_id":"FAQ14"},
+  {"query":"I want to see my lab reports online","expected_id":"FAQ17"},
+  {"query":"Will my medical insurance cover the hospital expenses?","expected_id":"FAQ26"},
+  {"query":"Until what time can I buy medicines from the pharmacy?","expected_id":"FAQ30"},
+  {"query":"Should I avoid eating before giving a blood sample?","expected_id":"FAQ33"},
+  {"query":"My online consultation URL is not opening","expected_id":"FAQ40"},
+  {"query":"Where can I share my experience about the hospital?","expected_id":"FAQ46"},
+  {"query":"I need emergency transport to the hospital","expected_id":"FAQ49"}
+]

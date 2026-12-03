@@ -1,0 +1,102 @@
+[
+    {
+        "query": "I no longer need my doctor's appointment",
+        "expected_id": "FAQ04",
+        "retrieved_ids": [
+            "FAQ05",
+            "FAQ07",
+            "FAQ01"
+        ],
+        "hit": false
+    },
+    {
+        "query": "When can I visit someone admitted in the hospital?",
+        "expected_id": "FAQ09",
+        "retrieved_ids": [
+            "FAQ09",
+            "FAQ12",
+            "FAQ45"
+        ],
+        "hit": true
+    },
+    {
+        "query": "What identification papers are required for a new patient?",
+        "expected_id": "FAQ14",
+        "retrieved_ids": [
+            "FAQ13",
+            "FAQ14",
+            "FAQ16"
+        ],
+        "hit": true
+    },
+    {
+        "query": "I want to see my lab reports online",
+        "expected_id": "FAQ17",
+        "retrieved_ids": [
+            "FAQ17",
+            "FAQ19",
+            "FAQ34"
+        ],
+        "hit": true
+    },
+    {
+        "query": "Will my medical insurance cover the hospital expenses?",
+        "expected_id": "FAQ26",
+        "retrieved_ids": [
+            "FAQ26",
+            "FAQ21",
+            "FAQ22"
+        ],
+        "hit": true
+    },
+    {
+        "query": "Until what time can I buy medicines from the pharmacy?",
+        "expected_id": "FAQ30",
+        "retrieved_ids": [
+            "FAQ30",
+            "FAQ29",
+            "FAQ31"
+        ],
+        "hit": true
+    },
+    {
+        "query": "Should I avoid eating before giving a blood sample?",
+        "expected_id": "FAQ33",
+        "retrieved_ids": [
+            "FAQ33",
+            "FAQ07",
+            "FAQ32"
+        ],
+        "hit": true
+    },
+    {
+        "query": "My online consultation URL is not opening",
+        "expected_id": "FAQ40",
+        "retrieved_ids": [
+            "FAQ40",
+            "FAQ38",
+            "FAQ39"
+        ],
+        "hit": true
+    },
+    {
+        "query": "Where can I share my experience about the hospital?",
+        "expected_id": "FAQ46",
+        "retrieved_ids": [
+            "FAQ10",
+            "FAQ46",
+            "FAQ12"
+        ],
+        "hit": true
+    },
+    {
+        "query": "I need emergency transport to the hospital",
+        "expected_id": "FAQ49",
+        "retrieved_ids": [
+            "FAQ41",
+            "FAQ12",
+            "FAQ49"
+        ],
+        "hit": true
+    }
+]
